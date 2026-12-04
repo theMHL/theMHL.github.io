@@ -6,7 +6,7 @@
   <title>Mark Lee - CG Animator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link href="https://fonts.cdnfonts.com/css/good-times" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -63,7 +63,7 @@
     }
 
     h1 {
-      font-family: 'Good Times', sans-serif;
+      font-family: 'Michroma', sans-serif;
       font-weight: 400;
       font-size: clamp(32px, 5vw, 72px);
       line-height: 1.05;
@@ -180,7 +180,7 @@
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--accent);
-      font-family: 'Good Times', sans-serif;
+      font-family: 'Michroma', sans-serif;
       cursor: default;
     }
 
@@ -306,7 +306,7 @@
     }
 
     .detail-cell .cell-value {
-      font-family: 'Good Times', sans-serif;
+      font-family: 'Michroma', sans-serif;
       font-size: 16px;
       font-weight: 400;
       color: var(--text);
@@ -336,7 +336,7 @@
     }
 
     .footer-name {
-      font-family: 'Good Times', sans-serif;
+      font-family: 'Michroma', sans-serif;
       font-size: 12px;
       color: var(--muted);
     }
@@ -364,6 +364,9 @@
       footer { flex-direction: column; align-items: flex-start; padding: 28px; }
       .header-scroll-links { margin-top: 20px; }
     }
+  
+    /* Michroma has one weight; thicken the big headings to a bold look */
+    h1, .section-label { font-weight: 700; -webkit-text-stroke: 0.02em currentColor; paint-order: stroke fill; }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
