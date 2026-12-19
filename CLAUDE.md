@@ -1,5 +1,18 @@
 # CLAUDE.md
 
+## What this is
+
+Mark Lee's CG animation portfolio: one page with three embedded YouTube reels (cinematic, character, commercials).
+
+## How it works
+
+Everything is in `index.html`: inline CSS, no build step, no dependencies to install. Open the file in a browser to check it, at desktop and phone width.
+
+## Rules
+
+- This repo is **public** and `main` is the live site, so a merge publishes. Never commit private details.
+- Keep the email address encoded as HTML entities, as it is now.
+
 ## Model routing
 
 Choose models by delegating with the Agent tool (you can't switch your own model). For each request, decide who does the work:
